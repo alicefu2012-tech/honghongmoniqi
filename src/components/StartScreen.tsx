@@ -38,7 +38,7 @@ export default function StartScreen() {
           <div className="flex justify-center mb-4">
             <Heart className="w-16 h-16 text-pink-500" fill="currentColor" />
           </div>
-          <CardTitle className="text-3xl font-bold bg-gradient-to-r from-pink-500 to-purple-600 bg-clip-text text-transparent">
+          <CardTitle className="text-3xl font-bold text-purple-600">
             哄哄模拟器
           </CardTitle>
           <CardDescription className="text-lg">
