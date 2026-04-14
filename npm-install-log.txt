@@ -1,0 +1,9 @@
+npm error code EBUSY
+npm error syscall rename
+npm error path E:\刘小排\projects\node_modules\jsx-ast-utils
+npm error dest E:\刘小排\projects\node_modules\.jsx-ast-utils-TBp44kVo
+npm error errno -4082
+npm error EBUSY: resource busy or locked, rename 'E:\刘小排\projects\node_modules\jsx-ast-utils' -> 'E:\刘小排\projects\node_modules\.jsx-ast-utils-TBp44kVo'
+npm error A complete log of this run can be found in: C:\Users\Administrator\AppData\Local\npm-cache\_logs\2026-04-10T08_38_49_625Z-debug-0.log
+
+Process exited with code 4294963214
